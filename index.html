@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Расписание группы 0331-09, 1 курс, Юриспруденция">
+  <title>Расписание 0331-09</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-top">
+        <div class="logo">
+          <span class="logo-icon">📅</span>
+          <div>
+            <h1>0331-09</h1>
+            <p class="subtitle">1 курс · Юриспруденция</p>
+          </div>
+        </div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Сменить тему">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+
+      <div class="week-switcher">
+        <button class="week-btn active" data-week="1">Неделя 1</button>
+        <button class="week-btn" data-week="2">Неделя 2</button>
+      </div>
+    </header>
+
+    <nav class="days" id="daysNav">
+      <!-- Days will be injected -->
+    </nav>
+
+    <main class="content">
+      <div class="day-info">
+        <h2 id="currentDayName">Понедельник</h2>
+        <span class="pair-count" id="pairCount">0 пар</span>
+      </div>
+      <div class="lessons" id="lessons">
+        <!-- Lessons cards -->
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>1 семестр 2026–2027 · Филиал</p>
+    </footer>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
